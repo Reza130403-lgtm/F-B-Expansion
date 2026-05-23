@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F&B Expansion Feasibility Analysis | Reza Pahlepi</title>
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --surface: #141418;
+            --primary: #3b82f6;
+            --text: #e5e7eb;
+            --dim: #9ca3af;
+            --accent: #10b981;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            background: var(--bg); 
+            color: var(--text);
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        #presentation { height: 100vh; position: relative; }
+        .slide {
+            position: absolute; width: 100%; height: 100%;
+            display: none; flex-direction: column; justify-content: center;
+            padding: 80px; opacity: 0; transition: opacity 0.5s ease;
+        }
+        .slide.active { display: flex; opacity: 1; }
+
+        h1 { font-size: 3rem; margin-bottom: 1rem; color: #fff; }
+        h2 { font-size: 2rem; margin-bottom: 2rem; color: var(--primary); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: var(--surface); padding: 25px; border-left: 4px solid var(--primary); border-radius: 4px; }
+        
+        .controls { position: fixed; bottom: 30px; right: 30px; z-index: 100; }
+        button { background: var(--primary); color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; font-weight: 600; }
+        
+        .kpi { font-size: 2.5rem; font-weight: bold; color: var(--accent); }
+    </style>
+</head>
+<body>
+
+<div id="presentation">
+    <!-- SLIDE 1 -->
+    <div class="slide active">
+        <h1>F&B Expansion Feasibility Analysis</h1>
+        <h2>Strategic Business & Location Analytics</h2>
+        <p style="color: var(--dim)">Confidential Business Case Study | <b>Presenter: Reza Pahlepi</b></p>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="slide">
+        <h2>Business Background</h2>
+        <p>The business planned to expand beverage outlets across Bengkulu Province, requiring a structured evaluation to identify strategic, operationally feasible expansion locations.</p>
+        <div class="grid" style="margin-top: 40px;">
+            <div class="card"><h3>Key Challenges</h3><p>Market potential identification, avoiding competitor-saturated zones, and data-driven site evaluation.</p></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 3 -->
+    <div class="slide">
+        <h2>Project Objectives</h2>
+        <ul style="list-style: none; font-size: 1.25rem;">
+            <li>✓ Identify high-potential expansion locations</li>
+            <li>✓ Analyze competitor concentration & saturation</li>
+            <li>✓ Evaluate operational feasibility</li>
+            <li>✓ Support strategic expansion decision-making</li>
+        </ul>
+    </div>
+
+    <!-- SLIDE 4 -->
+    <div class="slide">
+        <h2>Analytical Framework</h2>
+        <div class="grid">
+            <div class="card"><h3>Market Potential</h3><p>Population activity & consumer density.</p></div>
+            <div class="card"><h3>Competitor Analysis</h3><p>Concentration & saturation analysis.</p></div>
+            <div class="card"><h3>Operational</h3><p>Accessibility & distribution support.</p></div>
+            <div class="card"><h3>Viability</h3><p>Growth opportunity & scalability.</p></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 5 -->
+    <div class="slide">
+        <h2>Analytical Approach</h2>
+        <p>Utilizing a multi-faceted methodology to synthesize spatial data with business intelligence.</p>
+        <p style="margin-top: 20px;"><b>Methods:</b> Spatial mapping, Comparative analysis, Descriptive analytics.</p>
+        <p><b>Tools:</b> Power BI, Excel, SQL, GIS Mapping.</p>
+    </div>
+
+    <!-- SLIDE 6 -->
+    <div class="slide">
+        <h2>Location Prioritization</h2>
+        <div class="grid">
+            <div class="card"><div class="kpi">8</div><p>Total Recommendations</p></div>
+            <div class="card"><div class="kpi">5</div><p>Selected for Implementation</p></div>
+            <div class="card"><div class="kpi">3</div><p>Under Evaluation</p></div>
+        </div>
+        <p style="margin-top: 30px; font-style: italic;">"Selected by the business owner for actual branch expansion consideration."</p>
+    </div>
+
+    <!-- SLIDE 7 -->
+    <div class="slide">
+        <h2>Key Findings</h2>
+        <div class="card">
+            <p>• Medium-density commercial areas yielded superior expansion potential.</p>
+            <p>• High-traffic zones were frequently offset by excessive competitor concentration.</p>
+            <p>• Operational accessibility was the primary driver for successful branch longevity.</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 8 -->
+    <div class="slide">
+        <h2>Strategic Recommendations</h2>
+        <ul style="list-style: none; font-size: 1.25rem;">
+            <li>→ Prioritize balanced, medium-density commercial zones.</li>
+            <li>→ Apply phased expansion for operational stability.</li>
+            <li>→ Avoid high-saturation clusters to reduce market risk.</li>
+            <li>→ Institutionalize data-driven evaluation for future planning.</li>
+        </ul>
+    </div>
+
+    <!-- SLIDE 9 -->
+    <div class="slide">
+        <h2>Business Impact</h2>
+        <p>Driving high-stakes decision support with measurable outcomes:</p>
+        <div class="grid" style="margin-top: 30px;">
+            <div class="card"><h3>5 of 8</h3><p>Locations selected for immediate expansion</p></div>
+            <div class="card"><h3>Consistency</h3><p>Reduced subjective bias in site selection</p></div>
+        </div>
+    </div>
+
+    <!-- SLIDE 10 -->
+    <div class="slide">
+        <h2>Final Reflection</h2>
+        <p style="font-size: 1.2rem; line-height: 1.6;">"This project strengthened my understanding of how analytics supports strategic expansion by integrating operational, demographic, and market-based considerations into actionable insights."</p>
+        <p style="margin-top: 20px; color: var(--dim);">— Reza Pahlepi</p>
+    </div>
+</div>
+
+<div class="controls">
+    <button onclick="prev()">Previous</button>
+    <button onclick="next()">Next</button>
+</div>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+        slides.forEach((s, i) => s.classList.toggle('active', i === index));
+    }
+
+    function next() { if (currentSlide < slides.length - 1) { currentSlide++; showSlide(currentSlide); } }
+    function prev() { if (currentSlide > 0) { currentSlide--; showSlide(currentSlide); } }
+    
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') next();
+        if (e.key === 'ArrowLeft') prev();
+    });
+</script>
+
+</body>
+</html>
